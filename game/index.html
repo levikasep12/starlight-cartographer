@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starlight Cartographer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="frame">
+  <header id="topbar">
+    <div id="title-block">
+      <div id="game-title">STARLIGHT CARTOGRAPHER</div>
+      <div id="mission-line">Chart the Veyra Drift &middot; return to Meridian Dock with 120 Science</div>
+    </div>
+    <div id="resources">
+      <div class="res"><span class="res-label">FUEL</span><div class="bar"><div id="fuel-fill" class="fill fuel"></div></div><span id="fuel-num" class="res-num">100</span></div>
+      <div class="res"><span class="res-label">HULL</span><div class="bar"><div id="hull-fill" class="fill hull"></div></div><span id="hull-num" class="res-num">100</span></div>
+      <div class="res"><span class="res-label">ENERGY</span><div class="bar"><div id="energy-fill" class="fill energy"></div></div><span id="energy-num" class="res-num">100</span></div>
+      <div class="res sci"><span class="res-label">SCIENCE</span><span id="science-num" class="res-big">0 / 120</span></div>
+      <div class="res cargo"><span class="res-label">CARGO</span><span id="cargo-num" class="res-num">Ice 0 &middot; Alloy 0 &middot; Exotic 0</span></div>
+      <div class="res day"><span class="res-label">SOL</span><span id="day-num" class="res-big">1</span></div>
+    </div>
+  </header>
+  <div id="middle">
+    <canvas id="game" width="920" height="640"></canvas>
+    <aside id="side">
+      <div id="target-panel">
+        <div class="panel-head">NAV TARGET</div>
+        <div id="target-name">None plotted</div>
+        <div id="target-info">Click a world on the chart to plot a course. Fuel estimate appears here.</div>
+      </div>
+      <div id="log-panel">
+        <div class="panel-head">DISCOVERY LOG</div>
+        <ul id="log-list"></ul>
+      </div>
+      <div id="event-panel" class="hidden">
+        <div class="panel-head">SHIP EVENT</div>
+        <div id="event-text"></div>
+        <div id="event-choices"></div>
+      </div>
+    </aside>
+  </div>
+  <footer id="controls">
+    <span><b>Mouse</b> aim ship</span><span><b>W</b> thrust</span><span><b>S</b> brake</span>
+    <span><b>Shift</b> boost</span><span><b>Space</b> scan pulse</span><span><b>E</b> survey world</span>
+    <span><b>Click</b> plot course</span><span><b>R</b> refuel at dock</span><span><b>P</b> pause</span>
+  </footer>
+  <div id="overlay" class="hidden">
+    <div id="overlay-card">
+      <div id="overlay-title"></div>
+      <div id="overlay-body"></div>
+      <div id="overlay-hint">Press Enter to fly again</div>
+    </div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
